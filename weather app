@@ -1,0 +1,25 @@
+# wheather Forecast system in python
+
+weather_data={
+"kadapa": {"temp": 32,"condition": "sunny" , "humidity": 60},
+"hyderbad":{"temp": 30,"condition": "cloud","humidity":70},
+"chennai":{"temp":34,"condition": "Hot and humid","humidity":80},
+"banglore":{"temp":26,"condition": "pleasant","humidity":55},
+"vizag":{"temp":20,"condition": "Rainy", "humidity":85},
+}
+print("WEATHER FORECAST SYSTEM")
+city= input("city peru rayi: ")
+city=city.lower()
+
+if city in weather_data:
+    data=weather_data[city]
+    print("city:",city)
+    print("Temperature:",data["temp"])
+    print("condition:",data["condition"])
+    print("Humidity:",data["humidity"])
+    
+    
+
+else:
+    print("sorry,aa city data ledu")
+
